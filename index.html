@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>DrapePay · Macho Drape</title>
+    <link rel="stylesheet" href="style.css" />
+    <script type="module" src="app.js"></script>
+  </head>
+  <body>
+    <header>
+      <nav>
+        <strong
+          ><svg
+            width="32"
+            height="34"
+            viewBox="0 0 36 36"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="3"
+          >
+            <path
+              d="M5 31V5h11a13 13 0 1 1 0 26H5l24-24M12 23V12h5a6 6 0 0 1 0 12h-5"
+            /></svg
+          >DrapePay</strong
+        ><span class="brand">Macho Drape</span
+        ><span class="pill">● &nbsp; Stellar Testnet</span>
+      </nav>
+    </header>
+    <main>
+      <div class="toolbar">
+        <div>
+          <small>ATELIER &nbsp; / &nbsp; ORDERS</small>
+          <h1>Order workspace</h1>
+        </div>
+        <div class="tools">
+          <select aria-label="Select order" id="orders"></select
+          ><button id="new">＋ New order</button>
+        </div>
+      </div>
+      <div role="status" id="message">Reading contract from Stellar…</div>
+      <div id="view"></div>
+      <footer>
+        Testnet only &nbsp; · &nbsp; One local demo controls all three signing
+        accounts. Use fictional details.
+      </footer>
+    </main>
+    <dialog>
+      <form>
+        <small>MACHO DRAPE &nbsp; / &nbsp; DESIGNER</small>
+        <h2>New commission</h2>
+        <label
+          >Garment<input
+            name="item"
+            required
+            maxlength="60"
+            value="Ivory wedding kaftan"
+        /></label>
+        <label
+          >Buyer alias<input
+            name="client"
+            required
+            maxlength="50"
+            value="Demo client"
+        /></label>
+        <label
+          >Order details<input
+            name="details"
+            required
+            maxlength="160"
+            value="Ivory linen with a hand-finished neckline"
+        /></label>
+        <label
+          >Total in test XLM<input
+            type="number"
+            name="amount"
+            min="1"
+            max="1000"
+            value="100"
+            required
+        /></label>
+        <p>Materials 30% · Production 40% · Delivery 30%</p>
+        <p>
+          Creates a new Stellar Testnet contract. Use fictional information
+          only.
+        </p>
+        <div class="tools">
+          <button type="button" class="light" id="cancel">Cancel</button
+          ><button>Create contract →</button>
+        </div>
+      </form>
+    </dialog>
+  </body>
+</html>

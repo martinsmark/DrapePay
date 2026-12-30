@@ -1,0 +1,53 @@
+{
+  "id": "CD7BTZJU6ZMQSKUEYUZZTOMWZLI6H5Z5LBCZGWWIE3LUX7UA6UMB5TVL",
+  "terms": {
+    "item": "Ivory kaftan",
+    "amount": 20,
+    "client": "Demo client",
+    "details": "Hand-finished neckline"
+  },
+  "accounts": [
+    "GBEWRKPB6Y2S5OTKXIH2BMWW3RWXF7PQAED6VQBL3437TVSSVUTZT25X",
+    "GDJQXBS3CCESOVPMUKLUPCNTYZZQ5AHGICNPO5UUTHZXUWSDQXUYFJAG",
+    "GA327IVCGE36FATLGWSJ2LXKIANCWE5CUDRALHDZ2WNLS3IQNFXQ32QY"
+  ],
+  "history": [
+    {
+      "action": "Upload",
+      "hash": "87396a9d889de2172677f0b45bab835365fc9070c65226526745b7cc1f6b4448"
+    },
+    {
+      "action": "Create",
+      "hash": "322c858e2cc3b751f7cf8eb28c5c1c2eea273bf8c52ed255f37e0822018575ec"
+    },
+    {
+      "action": "fund",
+      "hash": "2c6999aaf852572fea849172f29946160cda7875bde930c95882a8946f26a87a"
+    },
+    {
+      "action": "submit",
+      "hash": "a1fa2a12da3b99c1dd390e44a9ffe46390d749ae4ea15614d0152e3b12f97259",
+      "note": "Linen cut to size"
+    },
+    {
+      "action": "approve",
+      "hash": "ab1af3f4a7c49fdf7406831a4f2dda1a9ec4ec29ebcd77366a897ee644d64916"
+    },
+    {
+      "action": "dispute",
+      "hash": "f4d2adb5077a8cac162ea837ef0ebbda1161b48b8661146527950523cc7cd4d1"
+    },
+    {
+      "action": "resume",
+      "hash": "49cc56449d962405d19eb6499c7ae7173fbf33ad834e681d9a442257cd4e3bb3"
+    },
+    {
+      "action": "dispute",
+      "hash": "f30164110721aa48aad3cb2cec847db8a8d4f38193f17e5f88c0c397d698c1b5"
+    },
+    {
+      "action": "refund",
+      "hash": "dbb3a096bdc89be96fcec1a55f533e78acc1a15b8c5609239c1f11d48d57ce7c"
+    }
+  ]
+}
