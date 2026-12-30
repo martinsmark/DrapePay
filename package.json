@@ -1,11 +1,14 @@
 {
   "name": "drapepay",
-  "version": "1.0.0",
+  "version": "2.0.0",
   "description": "Milestone escrow for made-to-measure orders on Stellar Testnet",
   "scripts": {
     "test": "node --test",
     "start": "node server.mjs",
-    "verify": "node verify.mjs"
+    "verify": "node verify.mjs",
+    "build": "node web/build.mjs",
+    "events": "node verify.mjs --events",
+    "studio": "node web/serve.mjs"
   },
   "keywords": [],
   "author": "",
@@ -13,5 +16,11 @@
   "type": "commonjs",
   "dependencies": {
     "@stellar/stellar-sdk": "^17.5.0"
+  },
+  "devDependencies": {
+    "@stellar/freighter-api": "^6.0.2",
+    "buffer": "^6.0.3",
+    "esbuild": "^0.28.2",
+    "prettier": "^3.10.3"
   }
 }

@@ -1,0 +1,62 @@
+{
+  "id": "CDWHAN2IXT5YLN5ZQABXJYYN542ZQ4X5J2U4WC2FXEMZOJD357KO7RUV",
+  "accounts": [
+    "GA4VY5R3T6N6ASSJRH3SB6DSUSSMGAGU5TJQ73ZYUFC7SOYBR5M7LIAI",
+    "GCKWS32JGVX4T5BRZ47FCS5O7SNOT4KSEYPKQH2IXZ4MGB42RFVS5V6L",
+    "GANDSMPECFTTOP64VKV4NTXCUH3WSE2VYDAT6PVXOPP227UD6M2MJY6L"
+  ],
+  "terms": {
+    "version": 2,
+    "item": "Indigo wedding agbada",
+    "fabric": "Handwoven indigo with a gold neckline",
+    "amount": 100,
+    "inches": [18, 42, 25, 9, 34, 26, 43],
+    "salt": "5a9a3a29ad4eebc13cc3842de44db9b5"
+  },
+  "history": [
+    {
+      "action": "Upload",
+      "hash": "80600f1d721c3634d1297347d033aae0a5df161e2d329cc2f2fec93c4a7ed43f"
+    },
+    {
+      "action": "Create",
+      "hash": "0098d3f515a74a00a5da340e45468885f1f449192ac4503abd86f906af59d402"
+    },
+    {
+      "action": "fund",
+      "hash": "0ba88abb67732ff7e97b7d5f58ae642e2f299326cdc53002db276d278905cce1"
+    },
+    {
+      "action": "submit",
+      "hash": "c2bf02cdcde641bb97fd4f1c3c7ff2426ceca045032baa819469fabe40dfdf46"
+    },
+    {
+      "action": "approve",
+      "hash": "12347c650fb182383efadf16e1231f1bfd584e71adafc950ca95f7cc902bb2b6"
+    },
+    {
+      "action": "submit",
+      "hash": "43694b9f01d8bb3c88aa9be74896e0c2756675e3bafe5119e5ddeff21abcabf5"
+    },
+    {
+      "action": "dispute",
+      "hash": "77f0044b583062856c2a29d6747019eff29e5bec0706bf59c47d7164ccbc738d"
+    },
+    {
+      "action": "resume",
+      "hash": "fd8ed407d0f61c1c5fbbd10cec6c39f4180da106e458a643e0290e4092e842a0"
+    },
+    {
+      "action": "approve",
+      "hash": "bc5464b6c2ea3fffb6bc2a9aca6a5564c8c9acd7598c9885e6562d93c4dd788d"
+    },
+    {
+      "action": "submit",
+      "hash": "786ab7ef45cdf1bb9f6c4037139147de02275de1043101a0262c779febdfa98f"
+    },
+    {
+      "action": "approve",
+      "hash": "8617c7e6653792bf84a42de52387dafd8f8f9379d17e9221f354e2a85e535dad"
+    }
+  ]
+}

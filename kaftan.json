@@ -1,0 +1,46 @@
+{
+  "id": "CDKKODUDRY5QBUPN4PFGBPAPDNLL3Z7U3DV3HIO7NDOEXYHDSIKIL5WO",
+  "accounts": [
+    "GAHLO6IPXGX7RIH3TTAYSTFMKXCU3TK667LQUI3OUZ42NOIP6TENTQ7Q",
+    "GB75SEXOAXIEWRGOPEN7M4TPTOACTSO3KTASKPOEHLVBOSJSUQTZB2TM",
+    "GBQPAJI2ZAX2JZ7YZM7E7TTMHWXHC2PPAQFEUCF3ZIQQZXVJH67NQ7MB"
+  ],
+  "terms": {
+    "version": 2,
+    "item": "Embroidered kaftan",
+    "fabric": "Handwoven indigo with a gold neckline",
+    "amount": 20,
+    "inches": [18, 42, 25, 9, 34, 26, 43],
+    "salt": "2cedff65c401c9bd314bc22c87f47e1b"
+  },
+  "history": [
+    {
+      "action": "Upload",
+      "hash": "cf8d5cf834c32a2ccf5138deab3eb41a6b155623fccaa85135c74bb1104ae2c3"
+    },
+    {
+      "action": "Create",
+      "hash": "0d44eb4927911ed01ae17f30fc362b76d437f1e43fddef3a13a501b043efd121"
+    },
+    {
+      "action": "fund",
+      "hash": "8ff5f55efc02abc4828da74b8643c56656a8dddd3d0074c7659ad29b59796562"
+    },
+    {
+      "action": "submit",
+      "hash": "74aac4c544212ccb282edc4a48d396afb06534b4b9e3f2da653e3202756c7096"
+    },
+    {
+      "action": "approve",
+      "hash": "62d52c3fc79744653f0895da8d0d701f13b61f40cdb3f70098c4410d247e86f2"
+    },
+    {
+      "action": "dispute",
+      "hash": "f20757ab56785aecc3d7dfd85cc41b15f3ebe58dd3a6b5aca529c45347fbc76e"
+    },
+    {
+      "action": "refund",
+      "hash": "787868ab1bd3be05c0c63aefaec8a99ead5a47d5df0b2365ff7c219cd19f379e"
+    }
+  ]
+}

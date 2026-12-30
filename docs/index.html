@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta name="referrer" content="no-referrer" />
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>DrapePay · Macho Drape</title>
+    <link rel="stylesheet" href="studio.css" />
+    <script type="module" src="studio.js"></script>
+  </head>
+  <body>
+    <header>
+      <nav>
+        <strong
+          ><svg
+            width="32"
+            height="34"
+            viewBox="0 0 36 36"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="3"
+          >
+            <path
+              d="M5 31V5h11a13 13 0 1 1 0 26H5l24-24M12 23V12h5a6 6 0 0 1 0 12h-5"
+            /></svg
+          >DrapePay</strong
+        ><span class="brand">Macho Drape</span
+        ><span class="pill">● &nbsp; Stellar Testnet</span>
+      </nav>
+    </header>
+    <main>
+      <div class="toolbar">
+        <div>
+          <small>ATELIER 2.0 &nbsp; / &nbsp; ORDERS</small>
+          <h1>Fitting room</h1>
+        </div>
+        <div class="tools">
+          <select aria-label="Select order" id="orders"></select
+          ><button id="new">＋ New order</button>
+        </div>
+      </div>
+      <div role="status" id="message">Reading contract from Stellar…</div>
+      <div class="welcome">
+        <span
+          >Review a live Testnet example or create an order with three
+          wallets.</span
+        ><a href="./DrapePay-2-Demo.mp4">Watch 64s demo ↗</a>
+        <a href="#guide" id="guideLink">How to try it ↓</a>
+      </div>
+      <div id="view"></div>
+      <section id="identity"></section>
+      <details id="guide">
+        <summary>How to test with three independent wallets</summary>
+        <p>
+          Open this site in three separate browser profiles. Choose a disposable
+          account in each or connect a funded Testnet extension. Keep all three
+          sessions open. Copy the buyer and arbitrator addresses into New order
+          in the designer session.
+        </p>
+        <p>
+          The designer shares the order link. Paste the link into the buyer’s
+          existing wallet tab. The buyer checks the fit and funds it. After each
+          submission the designer sends the updated link and any original photo
+          separately. The buyer verifies the file and approves. Other
+          participants can refresh for payments or disputes.
+        </p>
+        <p>
+          Test data only. Anyone with a link can read its measurements and
+          notes. Use fictional information. Photos stay on the device. A
+          disposable account is lost when this tab closes.
+        </p>
+      </details>
+      <footer>
+        <a
+          target="_blank"
+          rel="noopener"
+          href="https://github.com/martinsmark/DrapePay"
+          >Source &amp; local demo ↗</a
+        >
+        &nbsp; · &nbsp;
+        <a target="_blank" rel="noopener" href="./DrapePay-2-Demo.mp4"
+          >2.0 walkthrough ↗</a
+        >
+        &nbsp; · &nbsp; Fictional orders · No real funds
+      </footer>
+    </main>
+    <dialog id="commission">
+      <form id="create">
+        <small>MACHO DRAPE / DESIGNER</small>
+        <h2>Fit agreement</h2>
+        <p>
+          Use fictional data. The share link contains the full agreement. Only a
+          salted digest of the specifications goes on Stellar.
+        </p>
+        <label
+          >Garment<input
+            name="item"
+            required
+            maxlength="72"
+            value="Indigo wedding agbada"
+        /></label>
+        <label
+          >Fabric and finish<input
+            name="fabric"
+            required
+            maxlength="100"
+            value="Handwoven indigo with a gold neckline"
+        /></label>
+        <div id="sizes" class="sizes"></div>
+        <label
+          >Buyer’s Testnet address<input
+            name="buyer"
+            required
+            placeholder="G…"
+            pattern="G[A-Z2-7]{55}"
+        /></label>
+        <label
+          >Arbitrator’s Testnet address<input
+            name="judge"
+            required
+            placeholder="G…"
+            pattern="G[A-Z2-7]{55}"
+        /></label>
+        <p>
+          Designer signs two transactions to upload and deploy. Buyer accepts
+          these terms by funding the order.
+        </p>
+        <div class="tools">
+          <button type="button" class="light" id="cancel">Cancel</button
+          ><button>Create escrow</button>
+        </div>
+      </form>
+    </dialog>
+    <dialog id="wallet">
+      <small>STELLAR TESTNET ONLY</small>
+      <h2>Choose a wallet</h2>
+      <p>
+        Bring your own funded Testnet account or create a disposable one with
+        Friendbot. Disposable keys stay in this browser tab for this session.
+        Never use real funds.
+      </p>
+      <button id="extension">Connect extension</button>
+      <button id="guest">Create test account</button>
+      <p>
+        For a solo test, use three separate browser profiles or independently
+        opened tabs. Avoid duplicating an existing tab.
+      </p>
+      <button id="dismiss" class="light">Close</button>
+    </dialog>
+  </body>
+</html>

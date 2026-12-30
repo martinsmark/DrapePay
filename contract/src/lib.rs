@@ -131,3 +131,6 @@ impl Escrow {
         save(&e, &o);
     }
 }
+
+#[cfg(test)]
+mod test;

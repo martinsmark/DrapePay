@@ -3,3 +3,4 @@ contract/target/
 .demo*
 .env*
 *.log
+contract/test_snapshots/
